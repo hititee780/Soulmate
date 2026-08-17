@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soulmate - Find Your Match</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Auth Screen -->
+    <div id="authScreen">
+        <div class="auth-container">
+            <h1>💕 Soulmate</h1>
+            <p>Find Your Perfect Match</p>
+            
+            <div id="signupForm">
+                <h2>Sign Up</h2>
+                <input type="text" id="signupName" placeholder="Full Name">
+                <input type="email" id="signupEmail" placeholder="Email">
+                <input type="password" id="signupPassword" placeholder="Password">
+                <input type="number" id="signupAge" placeholder="Age">
+                <select id="signupGender">
+                    <option value="">Gender</option>
+                    <option value="male">Male</option>
+                    <option value="female">Female</option>
+                    <option value="other">Other</option>
+                </select>
+                <select id="signupInterestedIn">
+                    <option value="">Interested In</option>
+                    <option value="male">Men</option>
+                    <option value="female">Women</option>
+                    <option value="both">Both</option>
+                </select>
+                <button onclick="signup()">Sign Up</button>
+                <p>Already have account? <a href="#" onclick="showLogin()">Login</a></p>
+            </div>
+            
+            <div id="loginForm" style="display:none;">
+                <h2>Login</h2>
+                <input type="email" id="loginEmail" placeholder="Email">
+                <input type="password" id="loginPassword" placeholder="Password">
+                <button onclick="login()">Login</button>
+                <p>Don't have account? <a href="#" onclick="showSignup()">Sign Up</a></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main App -->
+    <div id="mainApp" style="display:none;">
+        <header>
+            <h1>💕 Soulmate</h1>
+            <nav>
+                <button class="active" data-tab="swipe">Discover</button>
+                <button data-tab="matches">Matches</button>
+                <button data-tab="profile">Profile</button>
+            </nav>
+            <button onclick="logout()">Logout</button>
+        </header>
+        
+        <main>
+            <div id="swipeTab" class="tab active">
+                <div id="cardContainer"></div>
+                <div class="swipe-buttons">
+                    <button onclick="swipeLeft()">✕</button>
+                    <button onclick="swipeRight()">♥</button>
+                </div>
+            </div>
+            
+            <div id="matchesTab" class="tab">
+                <h2>Your Matches</h2>
+                <div id="matchesGrid"></div>
+            </div>
+            
+            <div id="profileTab" class="tab">
+                <h2>Profile</h2>
+                <textarea id="profileBio" placeholder="About you..."></textarea>
+                <input type="text" id="profileInterests" placeholder="Interests (comma separated)">
+                <button onclick="saveProfile()">Save Profile</button>
+            </div>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

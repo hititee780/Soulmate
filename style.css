@@ -1,0 +1,187 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ff4b6e, #ff6b8a);
+    min-height: 100vh;
+}
+
+/* Auth Screen */
+#authScreen {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.auth-container {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.auth-container h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.auth-container p {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #ff4b6e;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: #e63e5e;
+}
+
+a {
+    color: #ff4b6e;
+    text-decoration: none;
+}
+
+/* Main App */
+#mainApp {
+    padding: 20px;
+}
+
+header {
+    background: white;
+    padding: 15px 20px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    font-size: 1.5rem;
+}
+
+nav {
+    display: flex;
+    gap: 10px;
+}
+
+nav button {
+    width: auto;
+    padding: 8px 15px;
+    margin: 0;
+    background: #f0f0f0;
+    color: #333;
+    font-size: 14px;
+}
+
+nav button.active {
+    background: #ff4b6e;
+    color: white;
+}
+
+/* Tabs */
+.tab {
+    display: none;
+}
+
+.tab.active {
+    display: block;
+}
+
+/* Swipe Cards */
+#cardContainer {
+    max-width: 400px;
+    margin: 0 auto;
+    min-height: 400px;
+}
+
+.card {
+    background: white;
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    background: #ddd;
+}
+
+.card h2 {
+    margin: 15px 0 5px;
+}
+
+.card p {
+    color: #666;
+}
+
+.swipe-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.swipe-buttons button {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    font-size: 24px;
+}
+
+/* Matches */
+#matchesGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 15px;
+}
+
+.match-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: center;
+}
+
+.match-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    background: #ddd;
+}
+
+.match-card h3 {
+    padding: 10px;
+    font-size: 14px;
+}
